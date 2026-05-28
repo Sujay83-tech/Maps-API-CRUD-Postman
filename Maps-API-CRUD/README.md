@@ -22,7 +22,7 @@ key=qaclick123
 
 ## Screenshots
 ### Add Place (POST)
-![AddPlace](screenshots/add_place.png)
+![AddPlace](screenshots/Add_Place.png)
 
 ### Get Place (GET)
 ![GetPlace](screenshots/get_place.png)
